@@ -10,4 +10,5 @@ export const env = {
   DATABASE_NAME: process.env.DATABASE_NAME ?? "",
   DATABASE_USER: process.env.DATABASE_USER ?? "",
   DATABASE_PASSWORD: process.env.DATABASE_PASSWORD ?? "",
+  JWT_SECRET: process.env.JWT_SECRET ?? "",
 };
