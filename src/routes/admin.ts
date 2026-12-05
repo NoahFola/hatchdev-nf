@@ -7,6 +7,7 @@ const router = Router();
 
 router.use(isAuthorized)
 router.get("/", isAuthorized, (req, res) => {
+    console.log(req.user);
     res.status(200).json({ message: "access granted" })
 })
 
